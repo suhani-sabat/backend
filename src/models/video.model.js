@@ -41,6 +41,6 @@ const videoSchema = new Schema(
     }
 )
 
-videoSchema.plugin(mongooseAggregatePaginate)
+videoSchema.plugin(mongooseAggregatePaginate) // through this we can write our own queries
 
 export const Video = mongoose.model("Video", videoSchema)
